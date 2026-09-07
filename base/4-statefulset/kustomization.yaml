@@ -1,0 +1,4 @@
+resources:
+- 1-postgres.yaml
+- 2-pgadmin.yaml
+- 3-k6.yaml

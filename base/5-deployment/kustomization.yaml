@@ -1,0 +1,6 @@
+resources:
+- 1-backoffice-be.yaml
+- 2-payment-gateway.yaml
+- 3-api-gateway.yaml
+- 4-backoffice.yaml
+- 5-ui.yaml
