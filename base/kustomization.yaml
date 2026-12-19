@@ -1,9 +1,9 @@
 resources:
-- 1-pipeline
+#- 1-pipeline
 - 2-configmap
 - 3-pvc
 - 4-statefulset
 - 5-deployment
 - 6-service
-- 7-route
+#- 7-route
 - 8-network-policy
