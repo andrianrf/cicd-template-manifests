@@ -6,4 +6,4 @@ resources:
 - 5-deployment
 - 6-service
 #- 7-route
-- 8-network-policy
+#- 8-network-policy
